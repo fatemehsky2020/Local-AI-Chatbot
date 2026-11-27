@@ -1,0 +1,107 @@
+
+DEEP LEARNING KNOWLEDGE BASE
+
+1. Introduction to Deep Learning
+
+Deep Learning is a subfield of Machine Learning that uses multi-layered artificial neural networks to learn complex patterns from large amounts of data.
+
+2. Artificial Neural Networks (ANN)
+
+An Artificial Neural Network consists of:
+- Input Layer
+- Hidden Layers
+- Output Layer
+
+Important concepts:
+- Neurons
+- Weights and Biases
+- Activation Functions
+- Forward Propagation
+- Backpropagation
+- Gradient Descent
+
+3. Common Activation Functions
+
+- ReLU: Commonly used in hidden layers.
+- Sigmoid: Maps values between 0 and 1.
+- Tanh: Maps values between -1 and 1.
+- Softmax: Converts output scores into class probabilities.
+
+4. Convolutional Neural Networks (CNN)
+
+CNNs are mainly used for image processing and computer vision.
+
+Main components:
+- Convolutional Layers
+- Filters and Kernels
+- Activation Functions
+- Pooling Layers
+- Fully Connected Layers
+
+Common applications:
+- Image Classification
+- Object Detection
+- Face Recognition
+- Medical Image Analysis
+
+5. Recurrent Neural Networks (RNN)
+
+RNNs are designed for sequential data.
+
+Common applications:
+- Time Series Forecasting
+- Text Processing
+- Sequence Prediction
+
+LSTM and GRU are improved RNN architectures that help capture longer-term dependencies.
+
+6. Natural Language Processing (NLP)
+
+NLP enables computers to process and understand human language.
+
+Common tasks:
+- Text Classification
+- Sentiment Analysis
+- Named Entity Recognition
+- Machine Translation
+- Text Summarization
+
+Common techniques and models:
+- Tokenization
+- Word Embeddings
+- Transformers
+- BERT
+- GPT
+
+7. Training Deep Learning Models
+
+Typical training workflow:
+1. Prepare and preprocess the dataset.
+2. Define the neural network architecture.
+3. Select a loss function.
+4. Choose an optimizer.
+5. Train the model over multiple epochs.
+6. Evaluate performance on validation data.
+7. Tune hyperparameters.
+
+8. Common Optimization Algorithms
+
+- SGD
+- Adam
+- RMSprop
+- AdamW
+
+9. Common Challenges
+
+- Overfitting
+- Vanishing Gradients
+- Exploding Gradients
+- High Computational Cost
+- Limited Training Data
+
+Common solutions:
+- Dropout
+- Batch Normalization
+- Data Augmentation
+- Early Stopping
+- Transfer Learning

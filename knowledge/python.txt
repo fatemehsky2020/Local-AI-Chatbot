@@ -1,0 +1,104 @@
+
+PYTHON PROGRAMMING KNOWLEDGE BASE
+
+1. Introduction to Python
+Python is a high-level, interpreted, general-purpose programming language widely used in AI, Machine Learning, Data Science, and Web Development.
+
+2. Python Data Types
+- int: Integer numbers
+- float: Decimal numbers
+- str: Text
+- bool: Boolean values
+- list: Mutable collection
+- tuple: Immutable collection
+- set: Unique elements
+- dict: Key-value pairs
+
+3. Control Structures
+- if, elif, else
+- for loops
+- while loops
+- break
+- continue
+- pass
+
+4. Functions
+Functions are reusable blocks of code.
+
+Important concepts:
+- def
+- Parameters and Arguments
+- Return Values
+- Default Arguments
+- Lambda Functions
+- *args and **kwargs
+
+5. Object-Oriented Programming (OOP)
+
+Main concepts:
+- Class
+- Object
+- Inheritance
+- Encapsulation
+- Polymorphism
+- Abstraction
+
+6. Exception Handling
+Python uses:
+- try
+- except
+- else
+- finally
+- raise
+
+7. Important Python Libraries
+
+NumPy:
+Used for numerical computing and multidimensional arrays.
+
+Pandas:
+Used for data manipulation and analysis.
+
+Matplotlib:
+Used for data visualization.
+
+Scikit-learn:
+Used for traditional Machine Learning algorithms and model evaluation.
+
+TensorFlow and Keras:
+Used for Deep Learning and neural network development.
+
+PyTorch:
+Used for Deep Learning research and development.
+
+8. Working with Data
+
+Common operations:
+- Reading CSV and Excel files
+- Handling missing values
+- Removing duplicates
+- Filtering data
+- Grouping and aggregation
+- Data visualization
+
+9. Python in Machine Learning
+
+Typical workflow:
+1. Import required libraries.
+2. Load the dataset.
+3. Explore the data.
+4. Preprocess features.
+5. Split training and testing data.
+6. Select a model.
+7. Train the model.
+8. Evaluate predictions.
+9. Save the trained model.
+
+10. Best Practices
+- Write readable and reusable code.
+- Use meaningful variable names.
+- Follow PEP 8 conventions.
+- Handle exceptions properly.
+- Use virtual environments.
+- Manage dependencies with requirements.txt.
+- Use Git for version control.
